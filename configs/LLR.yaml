@@ -1,0 +1,34 @@
+project:
+  name: "SFF"
+
+data:
+  image_size: 512
+  root_dataset: null
+
+model:
+  model_name: "LLR"
+  trainer_name: "trainer_LLR"
+  start_ch: 16
+
+training:
+  pre_modelG: null
+  pre_modelO: null
+
+  epoch: 500
+  batch_size: 24
+  base_save_dir: "./results_LLR"
+  start_decay_epoch: 400
+  verbosity: False
+  img_save_freq: 500
+
+  seed: 42
+  distributed: False
+  num_workers: 1
+  world_size: 1
+
+  lr: 0.0001
+  optimizer: "ADAM"
+  beta1: 0.5
+  beta2: 0.999
+
+  theta: 0.0005

@@ -1,0 +1,38 @@
+project:
+  name: "SFF"
+
+data:
+  image_size: 512
+  root_dataset: null
+
+model:
+  model_name: "MDRIN"
+  trainer_name: "trainer_MDRIN"
+  start_ch: 8
+
+training:
+  pre_modelG: null
+  pre_modelD: null
+  pre_modelO: null
+
+  mask: False
+  epoch: 500
+  batch_size: 8
+  base_save_dir: "./results_MDRIN"
+  start_decay_epoch: 300
+  verbosity: False
+  img_save_freq: 500
+
+  seed: 42
+  distributed: False
+  num_workers: 1
+  world_size: 1
+
+  lr: 0.00001
+  optimizer: "ADAM"
+  beta1: 0.5
+  beta2: 0.999
+  adv_weight: 0.1
+  gan_type: "hinge"
+  comp_img: False
+
