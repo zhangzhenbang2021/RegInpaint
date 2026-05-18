@@ -1,4 +1,4 @@
-# 3D Registration-Guided Deformable Residual Inpainting for ssEM Restoration
+# 3D Registration-Guided Deformable Residual Inpainting for ssEM Restoration (Accepted by Bioinformatics)
 
 ## Requirements
 - Python 3.8
